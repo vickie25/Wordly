@@ -65,7 +65,7 @@ function displayResults(wordData) {
     });
     
     if (!favorites.includes(word)) {
-        html += `<button id="add-favorite">❤️ Add to Favorites</button>`;
+        html += `<button id="add-favorite">Add to Favorites</button>`;
     } else {
         html += `<p>This word is already in your favorites.</p>`;
     }
